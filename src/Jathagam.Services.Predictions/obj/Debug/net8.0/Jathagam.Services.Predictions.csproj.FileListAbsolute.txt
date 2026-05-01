@@ -1,0 +1,17 @@
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\bin\Debug\net8.0\Jathagam.Services.Predictions.deps.json
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\bin\Debug\net8.0\Jathagam.Services.Predictions.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\bin\Debug\net8.0\Jathagam.Services.Predictions.pdb
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\bin\Debug\net8.0\Jathagam.Application.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\bin\Debug\net8.0\Jathagam.Domain.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\bin\Debug\net8.0\Jathagam.Domain.pdb
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\bin\Debug\net8.0\Jathagam.Application.pdb
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\Jathagam.Services.Predictions.csproj.AssemblyReference.cache
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\Jathagam.Services.Predictions.GeneratedMSBuildEditorConfig.editorconfig
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\Jathagam.Services.Predictions.AssemblyInfoInputs.cache
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\Jathagam.Services.Predictions.AssemblyInfo.cs
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\Jathagam.Services.Predictions.csproj.CoreCompileInputs.cache
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\Jathagam.7847B03B.Up2Date
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\Jathagam.Services.Predictions.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\refint\Jathagam.Services.Predictions.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\Jathagam.Services.Predictions.pdb
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\ref\Jathagam.Services.Predictions.dll

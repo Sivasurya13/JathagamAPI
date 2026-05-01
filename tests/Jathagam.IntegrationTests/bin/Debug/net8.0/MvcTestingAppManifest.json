@@ -1,0 +1,9 @@
+{
+  "Jathagam.Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Api",
+  "Jathagam.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application",
+  "Jathagam.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain",
+  "Jathagam.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Infrastructure",
+  "Jathagam.Persistence, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Persistence",
+  "Jathagam.Services.Astrology, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology",
+  "Jathagam.Services.Predictions, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Predictions"
+}

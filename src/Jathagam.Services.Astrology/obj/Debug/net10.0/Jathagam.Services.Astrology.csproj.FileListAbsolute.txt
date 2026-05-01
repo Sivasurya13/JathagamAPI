@@ -1,0 +1,17 @@
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\bin\Debug\net10.0\Jathagam.Services.Astrology.deps.json
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\bin\Debug\net10.0\Jathagam.Services.Astrology.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\bin\Debug\net10.0\Jathagam.Services.Astrology.pdb
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\bin\Debug\net10.0\Jathagam.Domain.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\bin\Debug\net10.0\Jathagam.Domain.pdb
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net10.0\Jathagam.Services.Astrology.csproj.AssemblyReference.cache
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net10.0\Jathagam.Services.Astrology.GeneratedMSBuildEditorConfig.editorconfig
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net10.0\Jathagam.Services.Astrology.AssemblyInfoInputs.cache
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net10.0\Jathagam.Services.Astrology.AssemblyInfo.cs
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net10.0\Jathagam.Services.Astrology.csproj.CoreCompileInputs.cache
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net10.0\Jathagam.D71E2D79.Up2Date
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net10.0\Jathagam.Services.Astrology.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net10.0\refint\Jathagam.Services.Astrology.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net10.0\Jathagam.Services.Astrology.pdb
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net10.0\ref\Jathagam.Services.Astrology.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\bin\Debug\net10.0\Jathagam.Application.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\bin\Debug\net10.0\Jathagam.Application.pdb

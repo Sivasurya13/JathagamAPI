@@ -1,0 +1,62 @@
+2026-04-14 08:52:51.994 +05:30 [INF] Jathagam API starting on Testing
+2026-04-14 08:55:22.277 +05:30 [INF] Jathagam API starting on Testing
+2026-04-14 08:55:22.277 +05:30 [INF] Jathagam API starting on Testing
+2026-04-14 08:55:26.792 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-04-14 08:55:26.792 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-04-14 08:55:33.458 +05:30 [INF] HTTP POST /api/v1/auth/register responded 400 in 6683.0572ms
+2026-04-14 08:55:33.458 +05:30 [INF] HTTP GET /api/v1/places/search responded 400 in 6685.8387ms
+2026-04-14 08:55:33.491 +05:30 [INF] HTTP POST /api/v1/auth/register responded 400 in 9.3533ms
+2026-04-14 08:55:33.712 +05:30 [INF] HTTP GET /health responded 200 in 166.0574ms
+2026-04-14 08:55:33.734 +05:30 [INF] HTTP POST /api/v1/auth/register responded 400 in 12.4759ms
+2026-04-14 08:55:34.234 +05:30 [INF] HTTP POST /api/v1/auth/login responded 401 in 497.1354ms
+2026-04-14 08:55:34.750 +05:30 [ERR] Geocoding search failed for query: Chennai
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 401 (Unauthorized).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Jathagam.Infrastructure.Geocoding.OpenCageGeocodingService.SearchAsync(String query, String languageCode, CancellationToken ct) in D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Infrastructure\Geocoding\OpenCageGeocodingService.cs:line 31
+2026-04-14 08:55:34.873 +05:30 [INF] HTTP GET /api/v1/places/search responded 200 in 1324.0502ms
+2026-04-14 08:56:46.654 +05:30 [INF] Jathagam API starting on Testing
+2026-04-14 08:56:46.654 +05:30 [INF] Jathagam API starting on Testing
+2026-04-14 08:56:48.427 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-04-14 08:56:48.427 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-04-14 08:56:48.661 +05:30 [INF] HTTP GET /api/v1/places/search responded 400 in 247.7711ms
+2026-04-14 08:56:50.279 +05:30 [ERR] Geocoding search failed for query: Chennai
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 401 (Unauthorized).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Jathagam.Infrastructure.Geocoding.OpenCageGeocodingService.SearchAsync(String query, String languageCode, CancellationToken ct) in D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Infrastructure\Geocoding\OpenCageGeocodingService.cs:line 31
+2026-04-14 08:56:50.372 +05:30 [INF] HTTP GET /api/v1/places/search responded 200 in 1618.5615ms
+2026-04-14 08:59:01.338 +05:30 [INF] Jathagam API starting on Testing
+2026-04-14 08:59:07.931 +05:30 [INF] HTTP POST /api/v1/auth/register responded 201 in 3415.8604ms
+2026-04-14 08:59:09.678 +05:30 [INF] HTTP POST /api/v1/auth/register responded 201 in 1679.2051ms
+2026-04-14 08:59:09.943 +05:30 [INF] HTTP GET /health responded 200 in 58.3702ms
+2026-04-14 08:59:10.598 +05:30 [INF] HTTP POST /api/v1/auth/register responded 201 in 638.0812ms
+2026-04-14 08:59:10.737 +05:30 [INF] HTTP POST /api/v1/auth/login responded 401 in 134.6166ms
+2026-04-14 08:59:11.418 +05:30 [INF] HTTP POST /api/v1/auth/register responded 201 in 662.7552ms
+2026-04-14 08:59:11.425 +05:30 [INF] HTTP POST /api/v1/auth/login responded 401 in 2.3035ms
+2026-04-14 08:59:11.964 +05:30 [INF] HTTP POST /api/v1/auth/register responded 201 in 530.0948ms
+2026-04-14 08:59:12.235 +05:30 [INF] Jathagam API starting on Testing
+2026-04-14 08:59:12.432 +05:30 [INF] HTTP GET /api/v1/places/search responded 400 in 93.6455ms
+2026-04-14 08:59:13.634 +05:30 [ERR] Geocoding search failed for query: Chennai
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 401 (Unauthorized).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Jathagam.Infrastructure.Geocoding.OpenCageGeocodingService.SearchAsync(String query, String languageCode, CancellationToken ct) in D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Infrastructure\Geocoding\OpenCageGeocodingService.cs:line 31
+2026-04-14 08:59:13.673 +05:30 [INF] HTTP GET /api/v1/places/search responded 200 in 1234.0862ms
+2026-04-14 09:00:06.871 +05:30 [INF] Jathagam API starting on Testing
+2026-04-14 09:00:11.379 +05:30 [INF] HTTP GET /api/v1/places/search responded 400 in 606.8911ms
+2026-04-14 09:00:13.037 +05:30 [ERR] Geocoding search failed for query: Chennai
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 401 (Unauthorized).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.Json.HttpClientJsonExtensions.<FromJsonAsyncCore>g__Core|12_0[TValue,TJsonOptions](HttpClient client, Task`1 responseTask, Boolean usingResponseHeadersRead, CancellationTokenSource linkedCTS, Func`4 deserializeMethod, TJsonOptions jsonOptions, CancellationToken cancellationToken)
+   at Jathagam.Infrastructure.Geocoding.OpenCageGeocodingService.SearchAsync(String query, String languageCode, CancellationToken ct) in D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Infrastructure\Geocoding\OpenCageGeocodingService.cs:line 31
+2026-04-14 09:00:13.140 +05:30 [INF] HTTP GET /api/v1/places/search responded 200 in 1483.7410ms
+2026-04-14 09:00:13.507 +05:30 [INF] Jathagam API starting on Testing
+2026-04-14 09:00:16.652 +05:30 [INF] HTTP POST /api/v1/auth/register responded 201 in 2940.4392ms
+2026-04-14 09:00:16.696 +05:30 [INF] HTTP POST /api/v1/auth/register responded 409 in 33.7322ms
+2026-04-14 09:00:16.743 +05:30 [INF] HTTP GET /health responded 200 in 43.1221ms
+2026-04-14 09:00:18.316 +05:30 [INF] HTTP POST /api/v1/auth/register responded 201 in 1567.3576ms
+2026-04-14 09:00:20.257 +05:30 [INF] HTTP POST /api/v1/auth/login responded 200 in 1937.2240ms
+2026-04-14 09:00:21.636 +05:30 [INF] HTTP POST /api/v1/auth/register responded 201 in 1369.5280ms
+2026-04-14 09:00:23.009 +05:30 [INF] HTTP POST /api/v1/auth/login responded 401 in 1370.8729ms
+2026-04-14 09:00:23.610 +05:30 [INF] HTTP POST /api/v1/auth/register responded 201 in 593.4191ms

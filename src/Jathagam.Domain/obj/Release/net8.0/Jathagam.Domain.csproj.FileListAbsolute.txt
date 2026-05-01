@@ -1,0 +1,11 @@
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\bin\Release\net8.0\Jathagam.Domain.deps.json
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\bin\Release\net8.0\Jathagam.Domain.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\bin\Release\net8.0\Jathagam.Domain.pdb
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Release\net8.0\Jathagam.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Release\net8.0\Jathagam.Domain.AssemblyInfoInputs.cache
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Release\net8.0\Jathagam.Domain.AssemblyInfo.cs
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Release\net8.0\Jathagam.Domain.csproj.CoreCompileInputs.cache
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Release\net8.0\Jathagam.Domain.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Release\net8.0\refint\Jathagam.Domain.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Release\net8.0\Jathagam.Domain.pdb
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Release\net8.0\ref\Jathagam.Domain.dll
