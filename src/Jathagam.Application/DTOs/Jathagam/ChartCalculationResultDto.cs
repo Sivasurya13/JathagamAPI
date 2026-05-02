@@ -2,11 +2,26 @@ using Jathagam.Domain.Enums;
 
 namespace Jathagam.Application.DTOs.Jathagam;
 
+/// <summary>
+/// Janma (birth) Nakshatra summary derived from the Moon's sidereal longitude.
+/// Includes Tamil display strings so the frontend never needs to localise internally.
+/// </summary>
+public record JanmaNakshatraDto(
+    Nakshatra Nakshatra,
+    string NakshatraTamil,
+    string NakshatraEnglish,
+    int Pada,
+    string PadaTamilLabel,
+    decimal MoonLongitude,
+    string NakshatraLord
+);
+
 public record ChartCalculationResultDto(
     decimal JulianDay,
     Ayanamsa Ayanamsa,
     decimal AyanamsaValue,
     LagnaDto Lagna,
+    JanmaNakshatraDto JanmaNakshatra,
     IReadOnlyList<PlanetPositionDto> PlanetaryPositions,
     IReadOnlyList<HousePositionDto> HousePositions,
     ChartDataDto ChartData,
@@ -19,7 +34,8 @@ public record ChartCalculationResultDto(
 public record LagnaDto(
     Rasi Rasi,
     decimal Longitude,
-    string Lord
+    string Lord,
+    Rasi NavamsaRasi
 );
 
 public record PlanetPositionDto(
@@ -32,7 +48,9 @@ public record PlanetPositionDto(
     int House,
     bool IsRetrograde,
     decimal SpeedPerDay,
-    Rasi NavamsaRasi
+    Rasi NavamsaRasi,
+    string NakshatraTamil,
+    string PadaTamilLabel
 );
 
 public record HousePositionDto(
@@ -43,7 +61,8 @@ public record HousePositionDto(
 
 public record ChartDataDto(
     IReadOnlyList<ChartCellDto> SouthIndianCells,
-    IReadOnlyList<ChartCellDto>? NorthIndianCells
+    IReadOnlyList<ChartCellDto>? NorthIndianCells,
+    IReadOnlyList<ChartCellDto> NavamsaSouthIndianCells
 );
 
 public record ChartCellDto(

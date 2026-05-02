@@ -508,6 +508,7 @@ D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.IntegrationTests\obj\Debu
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.IntegrationTests\obj\Debug\net8.0\Jathagam.IntegrationTests.AssemblyInfoInputs.cache
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.IntegrationTests\obj\Debug\net8.0\Jathagam.IntegrationTests.AssemblyInfo.cs
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.IntegrationTests\obj\Debug\net8.0\Jathagam.IntegrationTests.csproj.CoreCompileInputs.cache
+D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.IntegrationTests\obj\Debug\net8.0\Jathagam.IntegrationTests.sourcelink.json
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.IntegrationTests\obj\Debug\net8.0\Jathagam.5B9A2E60.Up2Date
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.IntegrationTests\obj\Debug\net8.0\Jathagam.IntegrationTests.dll
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.IntegrationTests\obj\Debug\net8.0\refint\Jathagam.IntegrationTests.dll

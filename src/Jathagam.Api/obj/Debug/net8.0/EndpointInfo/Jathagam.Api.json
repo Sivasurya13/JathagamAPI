@@ -1297,6 +1297,9 @@
           "lagna": {
             "$ref": "#/components/schemas/LagnaDto"
           },
+          "janmaNakshatra": {
+            "$ref": "#/components/schemas/JanmaNakshatraDto"
+          },
           "planetaryPositions": {
             "type": "array",
             "items": {
@@ -1375,6 +1378,13 @@
             "nullable": true
           },
           "northIndianCells": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ChartCellDto"
+            },
+            "nullable": true
+          },
+          "navamsaSouthIndianCells": {
             "type": "array",
             "items": {
               "$ref": "#/components/schemas/ChartCellDto"
@@ -1476,6 +1486,39 @@
         },
         "additionalProperties": false
       },
+      "JanmaNakshatraDto": {
+        "type": "object",
+        "properties": {
+          "nakshatra": {
+            "$ref": "#/components/schemas/Nakshatra"
+          },
+          "nakshatraTamil": {
+            "type": "string",
+            "nullable": true
+          },
+          "nakshatraEnglish": {
+            "type": "string",
+            "nullable": true
+          },
+          "pada": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "padaTamilLabel": {
+            "type": "string",
+            "nullable": true
+          },
+          "moonLongitude": {
+            "type": "number",
+            "format": "double"
+          },
+          "nakshatraLord": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
       "JathagamReportDto": {
         "type": "object",
         "properties": {
@@ -1528,6 +1571,9 @@
           "lord": {
             "type": "string",
             "nullable": true
+          },
+          "navamsaRasi": {
+            "$ref": "#/components/schemas/Rasi"
           }
         },
         "additionalProperties": false
@@ -1742,6 +1788,14 @@
           },
           "navamsaRasi": {
             "$ref": "#/components/schemas/Rasi"
+          },
+          "nakshatraTamil": {
+            "type": "string",
+            "nullable": true
+          },
+          "padaTamilLabel": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false

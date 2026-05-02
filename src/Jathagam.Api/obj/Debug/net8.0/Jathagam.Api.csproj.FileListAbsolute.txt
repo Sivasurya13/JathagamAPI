@@ -165,6 +165,7 @@ D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Api\obj\Debug\net8.0\Jathag
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Api\obj\Debug\net8.0\Jathagam.Api.csproj.CoreCompileInputs.cache
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Api\obj\Debug\net8.0\Jathagam.Api.MvcApplicationPartsAssemblyInfo.cs
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Api\obj\Debug\net8.0\Jathagam.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Api\obj\Debug\net8.0\Jathagam.Api.sourcelink.json
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Api\obj\Debug\net8.0\staticwebassets.build.json
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Api\obj\Debug\net8.0\staticwebassets.development.json
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Api\obj\Debug\net8.0\staticwebassets\msbuild.Jathagam.Api.Microsoft.AspNetCore.StaticWebAssets.props

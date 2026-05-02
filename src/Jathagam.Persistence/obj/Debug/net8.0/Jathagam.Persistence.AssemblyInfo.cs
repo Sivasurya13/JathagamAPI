@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Jathagam.Persistence")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ca1c409c5a57ecc12fa23f84636f01de1f7bbd07")]
 [assembly: System.Reflection.AssemblyProductAttribute("Jathagam.Persistence")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Jathagam.Persistence")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

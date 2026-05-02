@@ -169,4 +169,45 @@ internal static class VedicNames
 
     internal static bool IsInUpachaya(int house)
         => house is 3 or 6 or 10 or 11;
+
+    // ── Tamil display names ──────────────────────────────────────────────────────
+
+    /// <summary>Tamil names for all 27 Nakshatras, keyed by the Nakshatra enum.</summary>
+    internal static readonly Dictionary<Nakshatra, string> NakshatraTamilNames = new()
+    {
+        [Nakshatra.Ashwini]          = "அஸ்வினி",
+        [Nakshatra.Bharani]          = "பரணி",
+        [Nakshatra.Krittika]         = "கார்த்திகை",
+        [Nakshatra.Rohini]           = "ரோகிணி",
+        [Nakshatra.Mrigashira]       = "மிருகசீரிஷம்",
+        [Nakshatra.Ardra]            = "ஆர்த்ரா",
+        [Nakshatra.Punarvasu]        = "புனர்வசு",
+        [Nakshatra.Pushya]           = "பூசம்",
+        [Nakshatra.Ashlesha]         = "ஆயில்யம்",
+        [Nakshatra.Magha]            = "மகம்",
+        [Nakshatra.PurvaPhalguni]    = "பூரம்",
+        [Nakshatra.UttaraPhalguni]   = "உத்திரம்",
+        [Nakshatra.Hasta]            = "ஹஸ்தம்",
+        [Nakshatra.Chitra]           = "சித்திரை",
+        [Nakshatra.Swati]            = "சுவாதி",
+        [Nakshatra.Vishakha]         = "விசாகம்",
+        [Nakshatra.Anuradha]         = "அனுஷம்",
+        [Nakshatra.Jyeshtha]         = "கேட்டை",
+        [Nakshatra.Mula]             = "மூலம்",
+        [Nakshatra.PurvaAshadha]     = "பூராடம்",
+        [Nakshatra.UttaraAshadha]    = "உத்திராடம்",
+        [Nakshatra.Shravana]         = "திருவோணம்",
+        [Nakshatra.Dhanishtha]       = "அவிட்டம்",
+        [Nakshatra.Shatabhisha]      = "சதயம்",
+        [Nakshatra.PurvaBhadrapada]  = "பூரட்டாதி",
+        [Nakshatra.UttaraBhadrapada] = "உத்திரட்டாதி",
+        [Nakshatra.Revati]           = "ரேவதி",
+    };
+
+    /// <summary>
+    /// Tamil labels for pada (quarter) values 1–4.
+    /// Index 0 is unused so pada values map directly: PadaTamilLabels[pada].
+    /// </summary>
+    internal static readonly string[] PadaTamilLabels =
+        ["", "முதல் பாதம்", "இரண்டாம் பாதம்", "மூன்றாம் பாதம்", "நான்காம் பாதம்"];
 }

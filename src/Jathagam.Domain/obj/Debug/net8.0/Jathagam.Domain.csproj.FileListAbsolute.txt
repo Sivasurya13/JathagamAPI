@@ -5,6 +5,7 @@ D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jat
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jathagam.Domain.AssemblyInfoInputs.cache
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jathagam.Domain.AssemblyInfo.cs
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jathagam.Domain.csproj.CoreCompileInputs.cache
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jathagam.Domain.sourcelink.json
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jathagam.Domain.dll
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\refint\Jathagam.Domain.dll
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jathagam.Domain.pdb

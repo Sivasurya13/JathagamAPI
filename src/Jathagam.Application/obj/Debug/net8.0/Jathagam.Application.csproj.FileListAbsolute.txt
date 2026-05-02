@@ -8,6 +8,7 @@ D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Application\obj\Debug\net8.
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Application\obj\Debug\net8.0\Jathagam.Application.AssemblyInfoInputs.cache
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Application\obj\Debug\net8.0\Jathagam.Application.AssemblyInfo.cs
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Application\obj\Debug\net8.0\Jathagam.Application.csproj.CoreCompileInputs.cache
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Application\obj\Debug\net8.0\Jathagam.Application.sourcelink.json
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Application\obj\Debug\net8.0\Jathagam.146B3508.Up2Date
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Application\obj\Debug\net8.0\Jathagam.Application.dll
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Application\obj\Debug\net8.0\refint\Jathagam.Application.dll

@@ -10,6 +10,7 @@ D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debu
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net8.0\Jathagam.Services.Astrology.AssemblyInfoInputs.cache
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net8.0\Jathagam.Services.Astrology.AssemblyInfo.cs
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net8.0\Jathagam.Services.Astrology.csproj.CoreCompileInputs.cache
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net8.0\Jathagam.Services.Astrology.sourcelink.json
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net8.0\Jathagam.D71E2D79.Up2Date
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net8.0\Jathagam.Services.Astrology.dll
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Astrology\obj\Debug\net8.0\refint\Jathagam.Services.Astrology.dll

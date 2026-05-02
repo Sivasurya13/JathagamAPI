@@ -65,15 +65,17 @@ internal static class ChartLayoutBuilder
 
     internal static ChartDataDto Build(
         Rasi lagnaRasi,
+        Rasi navamsaLagnaRasi,
         IReadOnlyList<PlanetPositionDto> positions,
         ChartStyle style)
     {
-        var southCells = BuildSouthIndian(lagnaRasi, positions);
-        var northCells = style == ChartStyle.North
+        var southCells   = BuildSouthIndian(lagnaRasi, positions);
+        var northCells   = style == ChartStyle.North
             ? BuildNorthIndian(lagnaRasi, positions)
             : null;
+        var navamsaCells = BuildNavamsaSouthIndian(navamsaLagnaRasi, positions);
 
-        return new ChartDataDto(southCells, northCells);
+        return new ChartDataDto(southCells, northCells, navamsaCells);
     }
 
     private static IReadOnlyList<ChartCellDto> BuildSouthIndian(
@@ -118,6 +120,32 @@ internal static class ChartLayoutBuilder
                 .ToList();
 
             cells.Add(new ChartCellDto(pos, rasi, house == 1, grahasInCell));
+        }
+
+        return cells;
+    }
+
+    /// <summary>
+    /// Builds the D9 (Navamsa) South Indian chart grid.
+    /// Uses each planet's NavamsaRasi (already computed) instead of its Rasi.
+    /// The cell whose Rasi equals <paramref name="navamsaLagnaRasi"/> is flagged IsLagna.
+    /// </summary>
+    private static IReadOnlyList<ChartCellDto> BuildNavamsaSouthIndian(
+        Rasi navamsaLagnaRasi, IReadOnlyList<PlanetPositionDto> positions)
+    {
+        var cells = new List<ChartCellDto>(12);
+
+        for (int pos = 0; pos < 16; pos++)
+        {
+            Rasi? rasi = SouthPositionRasi[pos];
+            if (rasi is null) continue; // skip center cells
+
+            var grahasInCell = positions
+                .Where(p => p.NavamsaRasi == rasi)
+                .Select(p => VedicNames.GrahaName(p.Graha))
+                .ToList();
+
+            cells.Add(new ChartCellDto(pos, rasi.Value, rasi == navamsaLagnaRasi, grahasInCell));
         }
 
         return cells;

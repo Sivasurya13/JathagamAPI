@@ -11,6 +11,7 @@ D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Persistence\obj\Debug\net8.
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Persistence\obj\Debug\net8.0\Jathagam.Persistence.AssemblyInfoInputs.cache
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Persistence\obj\Debug\net8.0\Jathagam.Persistence.AssemblyInfo.cs
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Persistence\obj\Debug\net8.0\Jathagam.Persistence.csproj.CoreCompileInputs.cache
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Persistence\obj\Debug\net8.0\Jathagam.Persistence.sourcelink.json
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Persistence\obj\Debug\net8.0\Jathagam.E369F4A3.Up2Date
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Persistence\obj\Debug\net8.0\Jathagam.Persistence.dll
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Persistence\obj\Debug\net8.0\refint\Jathagam.Persistence.dll

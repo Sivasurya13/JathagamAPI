@@ -122,6 +122,7 @@ D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.UnitTests\obj\Debug\net8.
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.UnitTests\obj\Debug\net8.0\Jathagam.UnitTests.AssemblyInfoInputs.cache
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.UnitTests\obj\Debug\net8.0\Jathagam.UnitTests.AssemblyInfo.cs
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.UnitTests\obj\Debug\net8.0\Jathagam.UnitTests.csproj.CoreCompileInputs.cache
+D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.UnitTests\obj\Debug\net8.0\Jathagam.UnitTests.sourcelink.json
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.UnitTests\obj\Debug\net8.0\Jathagam.115F64DF.Up2Date
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.UnitTests\obj\Debug\net8.0\Jathagam.UnitTests.dll
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.UnitTests\obj\Debug\net8.0\refint\Jathagam.UnitTests.dll

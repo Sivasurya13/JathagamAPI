@@ -10,6 +10,7 @@ D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\De
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\Jathagam.Services.Predictions.AssemblyInfoInputs.cache
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\Jathagam.Services.Predictions.AssemblyInfo.cs
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\Jathagam.Services.Predictions.csproj.CoreCompileInputs.cache
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\Jathagam.Services.Predictions.sourcelink.json
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\Jathagam.7847B03B.Up2Date
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\Jathagam.Services.Predictions.dll
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Services.Predictions\obj\Debug\net8.0\refint\Jathagam.Services.Predictions.dll
