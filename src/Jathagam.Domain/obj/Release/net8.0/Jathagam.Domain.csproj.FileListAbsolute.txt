@@ -9,3 +9,4 @@ D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Release\net8.0\J
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Release\net8.0\refint\Jathagam.Domain.dll
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Release\net8.0\Jathagam.Domain.pdb
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Release\net8.0\ref\Jathagam.Domain.dll
+D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Release\net8.0\Jathagam.Domain.sourcelink.json

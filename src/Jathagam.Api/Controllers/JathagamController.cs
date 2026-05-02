@@ -64,7 +64,11 @@ public class JathagamController(
     {
         var userId = GetCurrentUserId();
         var result = await getHandler.HandleByIdAsync(id, userId, ct);
-        return result.Success ? Ok(result) : NotFound(result);
+        if (result.Success)
+            return Ok(result);
+        if (result.Error?.Code == "FORBIDDEN")
+            return StatusCode(StatusCodes.Status403Forbidden, result);
+        return NotFound(result);
     }
 
     [HttpGet("share/{token}")]
@@ -87,7 +91,11 @@ public class JathagamController(
         var userId = GetCurrentUserId();
         var result = await pdfHandler.HandleAsync(id, userId, lang, ct);
         if (!result.Success || result.Data is null)
+        {
+            if (result.Error?.Code == "FORBIDDEN")
+                return StatusCode(StatusCodes.Status403Forbidden, result);
             return NotFound(result);
+        }
 
         return File(result.Data, "application/pdf", $"jathagam-{id:N}.pdf");
     }

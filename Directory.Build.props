@@ -1,0 +1,9 @@
+<Project>
+  <!--
+    Use one MSBuild node by default to reduce RAM spikes when many projects load at once.
+    Faster build: dotnet build -maxcpucount:8
+  -->
+  <PropertyGroup>
+    <MaxCpuCount Condition="'$(MaxCpuCount)' == ''">1</MaxCpuCount>
+  </PropertyGroup>
+</Project>

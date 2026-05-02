@@ -13,12 +13,20 @@ public class GeneratePdfHandler(
     {
         var reportResponse = await getHandler.HandleByIdAsync(chartResultId, userId, ct);
         if (!reportResponse.Success || reportResponse.Data is null)
-            return ApiResponse<byte[]>.Fail("NOT_FOUND", "Jathagam not found.");
+        {
+            if (reportResponse.Error?.Code == "FORBIDDEN")
+                return ApiResponse<byte[]>.Fail("FORBIDDEN", reportResponse.Error.Message);
+            return ApiResponse<byte[]>.Fail(
+                "NOT_FOUND",
+                reportResponse.Error?.Message ?? "Jathagam not found.");
+        }
 
         var report = reportResponse.Data;
 
-        // Regenerate predictions for the requested language if different
-        var predictions = await predictionEngine.GenerateAsync(report.Chart, language, ct);
+        var lang = string.IsNullOrWhiteSpace(language) ? "ta" : language.Trim().ToLowerInvariant();
+        if (lang != "en") lang = "ta";
+
+        var predictions = await predictionEngine.GenerateAsync(report.Chart, lang, ct);
         var fullReport = report with { Predictions = predictions };
 
         var pdfBytes = await pdfService.GenerateJathagamPdfAsync(fullReport, ct);
