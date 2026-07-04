@@ -1,7 +1,6 @@
 using System.Net.Http.Json;
 using System.Web;
 using Jathagam.Application.DTOs.Places;
-using Jathagam.Application.Interfaces;
 using Jathagam.Infrastructure.Geocoding.Models;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Logging;
@@ -11,7 +10,7 @@ namespace Jathagam.Infrastructure.Geocoding;
 public class OpenCageGeocodingService(
     HttpClient httpClient,
     IConfiguration configuration,
-    ILogger<OpenCageGeocodingService> logger) : IGeocodingService
+    ILogger<OpenCageGeocodingService> logger)
 {
     private readonly string _apiKey = configuration["OpenCage:ApiKey"]
         ?? throw new InvalidOperationException("OpenCage:ApiKey is not configured.");
@@ -41,26 +40,43 @@ public class OpenCageGeocodingService(
                 .Where(r =>
                     !string.IsNullOrWhiteSpace(r.Formatted) &&
                     !string.IsNullOrWhiteSpace(r.Components.CountryCode))
-                .Select(r => new PlaceSearchResultDto(
-                    r.Formatted,
-                    r.Geometry.Lat,
-                    r.Geometry.Lng,
-                    string.IsNullOrWhiteSpace(r.Annotations.Timezone.Name) ? "UTC" : r.Annotations.Timezone.Name,
-                    r.Components.CountryCode.ToUpper(),
-                    r.Components.State,
-                    r.Components.City.Length > 0
-                        ? r.Components.City
-                        : r.Components.Town.Length > 0
-                            ? r.Components.Town
-                            : r.Components.Village
-                ))
+                .Select(r =>
+                {
+                    var city = ResolvePlaceName(
+                        r.Components.City,
+                        r.Components.Town,
+                        r.Components.Village,
+                        r.Components.County);
+
+                    return new PlaceSearchResultDto(
+                        city,
+                        r.Formatted,
+                        r.Geometry.Lat,
+                        r.Geometry.Lng,
+                        string.IsNullOrWhiteSpace(r.Annotations.Timezone.Name) ? "UTC" : r.Annotations.Timezone.Name,
+                        r.Components.CountryCode.ToUpperInvariant(),
+                        r.Components.State ?? string.Empty,
+                        city
+                    );
+                })
                 .ToList()
                 .AsReadOnly();
         }
         catch (Exception ex)
         {
-            logger.LogError(ex, "Geocoding search failed for query: {Query}", query);
+            logger.LogWarning(ex, "OpenCage geocoding failed for query: {Query}", query);
             return [];
         }
+    }
+
+    private static string ResolvePlaceName(params string?[] candidates)
+    {
+        foreach (var candidate in candidates)
+        {
+            if (!string.IsNullOrWhiteSpace(candidate))
+                return candidate;
+        }
+
+        return string.Empty;
     }
 }

@@ -1,6 +1,7 @@
 namespace Jathagam.Application.DTOs.Places;
 
 public record PlaceSearchResultDto(
+    string Name,
     string DisplayName,
     decimal Latitude,
     decimal Longitude,

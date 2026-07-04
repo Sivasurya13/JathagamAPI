@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Jathagam.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+61cb55e52e8be0105eeeeb27d5f5a209c89f959c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5baa5cb596cd37a3c1575c55b09407a7211dc908")]
 [assembly: System.Reflection.AssemblyProductAttribute("Jathagam.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Jathagam.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

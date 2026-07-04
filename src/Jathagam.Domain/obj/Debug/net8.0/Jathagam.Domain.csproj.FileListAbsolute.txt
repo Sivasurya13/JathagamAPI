@@ -10,3 +10,15 @@ D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jat
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\refint\Jathagam.Domain.dll
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jathagam.Domain.pdb
 D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\ref\Jathagam.Domain.dll
+C:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\bin\Debug\net8.0\Jathagam.Domain.deps.json
+C:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\bin\Debug\net8.0\Jathagam.Domain.dll
+C:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\bin\Debug\net8.0\Jathagam.Domain.pdb
+C:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jathagam.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jathagam.Domain.AssemblyInfoInputs.cache
+C:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jathagam.Domain.AssemblyInfo.cs
+C:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jathagam.Domain.csproj.CoreCompileInputs.cache
+C:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jathagam.Domain.sourcelink.json
+C:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jathagam.Domain.dll
+C:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\refint\Jathagam.Domain.dll
+C:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\Jathagam.Domain.pdb
+C:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Domain\obj\Debug\net8.0\ref\Jathagam.Domain.dll

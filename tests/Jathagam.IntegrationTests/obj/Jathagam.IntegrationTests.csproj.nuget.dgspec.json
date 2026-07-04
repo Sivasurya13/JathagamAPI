@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.IntegrationTests\\Jathagam.IntegrationTests.csproj": {}
+    "C:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.IntegrationTests\\Jathagam.IntegrationTests.csproj": {}
   },
   "projects": {
-    "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Api\\Jathagam.Api.csproj": {
+    "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Api\\Jathagam.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Api\\Jathagam.Api.csproj",
+        "projectUniqueName": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Api\\Jathagam.Api.csproj",
         "projectName": "Jathagam.Api",
-        "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Api\\Jathagam.Api.csproj",
+        "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Api\\Jathagam.Api.csproj",
         "packagesPath": "C:\\Users\\Home\\.nuget\\packages\\",
-        "outputPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Api\\obj\\",
+        "outputPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Api\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -32,20 +32,20 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj"
               },
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Infrastructure\\Jathagam.Infrastructure.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Infrastructure\\Jathagam.Infrastructure.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Infrastructure\\Jathagam.Infrastructure.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Infrastructure\\Jathagam.Infrastructure.csproj"
               },
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Persistence\\Jathagam.Persistence.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Persistence\\Jathagam.Persistence.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Persistence\\Jathagam.Persistence.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Persistence\\Jathagam.Persistence.csproj"
               },
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\Jathagam.Services.Astrology.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\Jathagam.Services.Astrology.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\Jathagam.Services.Astrology.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\Jathagam.Services.Astrology.csproj"
               },
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Predictions\\Jathagam.Services.Predictions.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Predictions\\Jathagam.Services.Predictions.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Predictions\\Jathagam.Services.Predictions.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Predictions\\Jathagam.Services.Predictions.csproj"
               }
             }
           }
@@ -59,7 +59,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -119,18 +120,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.419/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj": {
+    "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj",
+        "projectUniqueName": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj",
         "projectName": "Jathagam.Application",
-        "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj",
+        "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj",
         "packagesPath": "C:\\Users\\Home\\.nuget\\packages\\",
-        "outputPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\obj\\",
+        "outputPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -151,8 +152,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj"
               }
             }
           }
@@ -166,7 +167,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -201,18 +203,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.419/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj": {
+    "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj",
+        "projectUniqueName": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj",
         "projectName": "Jathagam.Domain",
-        "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj",
+        "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj",
         "packagesPath": "C:\\Users\\Home\\.nuget\\packages\\",
-        "outputPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\obj\\",
+        "outputPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -244,7 +246,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -265,18 +268,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.419/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Infrastructure\\Jathagam.Infrastructure.csproj": {
+    "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Infrastructure\\Jathagam.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Infrastructure\\Jathagam.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Infrastructure\\Jathagam.Infrastructure.csproj",
         "projectName": "Jathagam.Infrastructure",
-        "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Infrastructure\\Jathagam.Infrastructure.csproj",
+        "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Infrastructure\\Jathagam.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\Home\\.nuget\\packages\\",
-        "outputPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Infrastructure\\obj\\",
+        "outputPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -297,11 +300,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj"
               },
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj"
               }
             }
           }
@@ -315,7 +318,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -354,18 +358,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.419/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Persistence\\Jathagam.Persistence.csproj": {
+    "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Persistence\\Jathagam.Persistence.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Persistence\\Jathagam.Persistence.csproj",
+        "projectUniqueName": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Persistence\\Jathagam.Persistence.csproj",
         "projectName": "Jathagam.Persistence",
-        "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Persistence\\Jathagam.Persistence.csproj",
+        "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Persistence\\Jathagam.Persistence.csproj",
         "packagesPath": "C:\\Users\\Home\\.nuget\\packages\\",
-        "outputPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Persistence\\obj\\",
+        "outputPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Persistence\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -386,11 +390,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj"
               },
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj"
               }
             }
           }
@@ -404,7 +408,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -441,18 +446,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.419/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\Jathagam.Services.Astrology.csproj": {
+    "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\Jathagam.Services.Astrology.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\Jathagam.Services.Astrology.csproj",
+        "projectUniqueName": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\Jathagam.Services.Astrology.csproj",
         "projectName": "Jathagam.Services.Astrology",
-        "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\Jathagam.Services.Astrology.csproj",
+        "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\Jathagam.Services.Astrology.csproj",
         "packagesPath": "C:\\Users\\Home\\.nuget\\packages\\",
-        "outputPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\obj\\",
+        "outputPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -473,11 +478,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj"
               },
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj"
               }
             }
           }
@@ -491,7 +496,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -522,18 +528,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.419/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Predictions\\Jathagam.Services.Predictions.csproj": {
+    "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Predictions\\Jathagam.Services.Predictions.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Predictions\\Jathagam.Services.Predictions.csproj",
+        "projectUniqueName": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Predictions\\Jathagam.Services.Predictions.csproj",
         "projectName": "Jathagam.Services.Predictions",
-        "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Predictions\\Jathagam.Services.Predictions.csproj",
+        "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Predictions\\Jathagam.Services.Predictions.csproj",
         "packagesPath": "C:\\Users\\Home\\.nuget\\packages\\",
-        "outputPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Predictions\\obj\\",
+        "outputPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Predictions\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -554,11 +560,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj"
               },
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj"
               }
             }
           }
@@ -572,7 +578,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -593,18 +600,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.419/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.IntegrationTests\\Jathagam.IntegrationTests.csproj": {
+    "C:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.IntegrationTests\\Jathagam.IntegrationTests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.IntegrationTests\\Jathagam.IntegrationTests.csproj",
+        "projectUniqueName": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.IntegrationTests\\Jathagam.IntegrationTests.csproj",
         "projectName": "Jathagam.IntegrationTests",
-        "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.IntegrationTests\\Jathagam.IntegrationTests.csproj",
+        "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.IntegrationTests\\Jathagam.IntegrationTests.csproj",
         "packagesPath": "C:\\Users\\Home\\.nuget\\packages\\",
-        "outputPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.IntegrationTests\\obj\\",
+        "outputPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.IntegrationTests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -625,8 +632,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Api\\Jathagam.Api.csproj": {
-                "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Api\\Jathagam.Api.csproj"
+              "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Api\\Jathagam.Api.csproj": {
+                "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Api\\Jathagam.Api.csproj"
               }
             }
           }
@@ -640,7 +647,8 @@
           "enableAudit": "true",
           "auditLevel": "low",
           "auditMode": "direct"
-        }
+        },
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net8.0": {
@@ -687,7 +695,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.419/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

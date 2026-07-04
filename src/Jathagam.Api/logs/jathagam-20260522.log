@@ -1,0 +1,16 @@
+2026-05-22 22:38:58.768 +05:30 [WRN] Database is not reachable at startup. API will start without running migrations.
+2026-05-22 22:38:59.427 +05:30 [INF] Jathagam API starting on Development
+2026-05-22 22:38:59.549 +05:30 [INF] User profile is available. Using 'C:\Users\Home\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-05-22 22:39:11.042 +05:30 [INF] Now listening on: http://localhost:5000
+2026-05-22 22:39:12.180 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-05-22 22:39:12.183 +05:30 [INF] Hosting environment: Development
+2026-05-22 22:39:12.185 +05:30 [INF] Content root path: D:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Api
+2026-05-22 22:42:44.621 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/index.html - null null
+2026-05-22 22:44:29.423 +05:30 [WRN] Unable to contact VS to retrieve Browser Link script tag.
+2026-05-22 22:44:37.304 +05:30 [INF] HTTP GET /swagger/index.html responded 200 in 1591.4669ms
+2026-05-22 22:44:37.353 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/index.html - 200 null text/html;charset=utf-8 113759.8032ms
+2026-05-22 22:45:19.586 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - null null
+2026-05-22 22:45:19.775 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/_framework/aspnetcore-browser-refresh.js - 200 13760 application/javascript; charset=utf-8 189.4304ms
+2026-05-22 22:45:21.163 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - null null
+2026-05-22 22:45:25.047 +05:30 [INF] HTTP GET /swagger/v1/swagger.json responded 200 in 3871.4519ms
+2026-05-22 22:45:25.056 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 3892.6281ms

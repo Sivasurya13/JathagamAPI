@@ -515,3 +515,4 @@ D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.IntegrationTests\obj\Debu
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.IntegrationTests\obj\Debug\net8.0\Jathagam.IntegrationTests.pdb
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.IntegrationTests\obj\Debug\net8.0\Jathagam.IntegrationTests.genruntimeconfig.cache
 D:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.IntegrationTests\obj\Debug\net8.0\ref\Jathagam.IntegrationTests.dll
+d:\Enterprise Web Apps\Jathagam\Backend\tests\Jathagam.IntegrationTests\bin\Debug\net8.0\Jathagam.Api.staticwebassets.endpoints.json

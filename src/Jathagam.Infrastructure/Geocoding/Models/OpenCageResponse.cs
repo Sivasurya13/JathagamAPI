@@ -51,6 +51,9 @@ public class OpenCageComponents
 
     [JsonPropertyName("village")]
     public string Village { get; set; } = string.Empty;
+
+    [JsonPropertyName("county")]
+    public string County { get; set; } = string.Empty;
 }
 
 public class OpenCageAnnotations

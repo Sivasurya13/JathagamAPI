@@ -6523,11 +6523,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.UnitTests\\Jathagam.UnitTests.csproj",
+      "projectUniqueName": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.UnitTests\\Jathagam.UnitTests.csproj",
       "projectName": "Jathagam.UnitTests",
-      "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.UnitTests\\Jathagam.UnitTests.csproj",
+      "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.UnitTests\\Jathagam.UnitTests.csproj",
       "packagesPath": "C:\\Users\\Home\\.nuget\\packages\\",
-      "outputPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.UnitTests\\obj\\",
+      "outputPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.UnitTests\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -6548,14 +6548,14 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj": {
-              "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj"
+            "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj": {
+              "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Application\\Jathagam.Application.csproj"
             },
-            "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj": {
-              "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj"
+            "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj": {
+              "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Domain\\Jathagam.Domain.csproj"
             },
-            "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\Jathagam.Services.Astrology.csproj": {
-              "projectPath": "D:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\Jathagam.Services.Astrology.csproj"
+            "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\Jathagam.Services.Astrology.csproj": {
+              "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\src\\Jathagam.Services.Astrology\\Jathagam.Services.Astrology.csproj"
             }
           }
         }
@@ -6569,7 +6569,8 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      }
+      },
+      "SdkAnalysisLevel": "10.0.200"
     },
     "frameworks": {
       "net8.0": {
@@ -6616,8 +6617,16 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.419/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json"
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json."
+    }
+  ]
 }

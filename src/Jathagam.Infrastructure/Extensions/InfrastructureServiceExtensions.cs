@@ -24,14 +24,23 @@ public static class InfrastructureServiceExtensions
 
         services.AddScoped<IPdfService, JathagamPdfService>();
 
-        // Geocoding
-        services.AddHttpClient<IGeocodingService, OpenCageGeocodingService>(client =>
+        // Geocoding — OpenCage primary, Nominatim fallback
+        services.AddHttpClient<OpenCageGeocodingService>(client =>
         {
             var baseUrl = configuration["OpenCage:BaseUrl"]
                 ?? "https://api.opencagedata.com/geocode/v1/";
             client.BaseAddress = new Uri(baseUrl);
             client.Timeout = TimeSpan.FromSeconds(10);
         });
+
+        services.AddHttpClient<NominatimGeocodingService>(client =>
+        {
+            client.BaseAddress = new Uri("https://nominatim.openstreetmap.org/");
+            client.DefaultRequestHeaders.Add("User-Agent", "JathagamApp/1.0 (Tamil Jathagam)");
+            client.Timeout = TimeSpan.FromSeconds(10);
+        });
+
+        services.AddTransient<IGeocodingService, CompositeGeocodingService>();
 
         // JWT authentication middleware
         var jwtSecret = configuration["Jwt:Secret"]
