@@ -56,8 +56,8 @@ public sealed class AstrologyEngine : IAstrologyEngine
         Rasi lagnaRasi        = RasiMapper.GetRasi(lagnaLon);
         Rasi navamsaLagnaRasi = NavamsaCalculator.GetNavamsaRasi(lagnaLon);
 
-        // 6. Map planets to DTOs (includes NavamsaRasi, NakshatraTamil, PadaTamilLabel)
-        var planetDtos = BuildPlanetDtos(rawPlanets, lagnaRasi);
+        // 6. Map 9 planets to DTOs (includes SignLord + NakshatraLord)
+        var ninePlanetDtos = BuildPlanetDtos(rawPlanets, lagnaRasi);
 
         // 7. House cusp list
         var houseDtos = HouseCalculator.BuildHousePositions(lagnaRasi);
@@ -77,19 +77,35 @@ public sealed class AstrologyEngine : IAstrologyEngine
         // 9. Vimshottari Dasha
         var dashas = DashaCalculator.Calculate(input.DateOfBirth, rawPlanets[(int)Graha.Moon].Longitude);
 
-        // 10. Yogas and Doshas
-        var planetTuples = planetDtos
+        // 10. Yogas and Doshas (use only the 9-planet tuples indexed by Graha enum value)
+        var planetTuples = ninePlanetDtos
             .Select(p => (p.Rasi, p.House, p.IsRetrograde))
             .ToArray();
 
         var yogas  = YogaDetector.Detect(planetTuples, lagnaRasi);
         var doshas = DoshaDetector.Detect(planetTuples, lagnaRasi);
 
-        // 11. Rasi chart + Navamsa (D9) chart grid
-        var chartData = ChartLayoutBuilder.Build(lagnaRasi, navamsaLagnaRasi, planetDtos, input.ChartStyle);
+        // 11. Chart grids — built from 9 planets only; Lagna is shown via IsLagna cell flag
+        var chartData = ChartLayoutBuilder.Build(lagnaRasi, navamsaLagnaRasi, ninePlanetDtos, input.ChartStyle);
 
         // 12. JanmaNakshatra from Moon's longitude
         var janmaNakshatra = BuildJanmaNakshatra(rawPlanets[(int)Graha.Moon].Longitude);
+
+        // 13. Append Lagna as 10th row in the planets table
+        var allPlanetDtos = BuildAllPlanetDtos(ninePlanetDtos, lagnaLon, lagnaRasi, navamsaLagnaRasi);
+
+        // 14. Numerology
+        var numerology = NumerologyCalculator.Calculate(input.DateOfBirth, lagnaRasi);
+
+        // 15. Marriage suggestions
+        var marriageSuggestions = MarriageSuggestionsCalculator.Calculate(
+            lagnaRasi, janmaNakshatra.Nakshatra, ninePlanetDtos);
+
+        // 16. Vastu details
+        var vastuDetails = VastuDetailsCalculator.Calculate(lagnaRasi);
+
+        // 17. Ashtakavarga (Sun + Moon)
+        var ashtakavarga = AshtakavargaCalculator.Calculate(ninePlanetDtos, lagnaRasi);
 
         var lagnaDto = new LagnaDto(
             Rasi:        lagnaRasi,
@@ -98,18 +114,22 @@ public sealed class AstrologyEngine : IAstrologyEngine
             NavamsaRasi: navamsaLagnaRasi);
 
         return new ChartCalculationResultDto(
-            JulianDay:          (decimal)jd,
-            Ayanamsa:           input.Ayanamsa,
-            AyanamsaValue:      (decimal)ayanamsaValue,
-            Lagna:              lagnaDto,
-            JanmaNakshatra:     janmaNakshatra,
-            PlanetaryPositions: planetDtos,
-            HousePositions:     houseDtos,
-            ChartData:          chartData,
-            Panchangam:         panchangam,
-            MahaDashas:         dashas,
-            Yogas:              yogas,
-            Doshas:             doshas);
+            JulianDay:           (decimal)jd,
+            Ayanamsa:            input.Ayanamsa,
+            AyanamsaValue:       (decimal)ayanamsaValue,
+            Lagna:               lagnaDto,
+            JanmaNakshatra:      janmaNakshatra,
+            PlanetaryPositions:  allPlanetDtos,
+            HousePositions:      houseDtos,
+            ChartData:           chartData,
+            Panchangam:          panchangam,
+            MahaDashas:          dashas,
+            Yogas:               yogas,
+            Doshas:              doshas,
+            Numerology:          numerology,
+            MarriageSuggestions: marriageSuggestions,
+            VastuDetails:        vastuDetails,
+            Ashtakavarga:        ashtakavarga);
     }
 
     private static IReadOnlyList<PlanetPositionDto> BuildPlanetDtos(
@@ -128,6 +148,7 @@ public sealed class AstrologyEngine : IAstrologyEngine
             var (nakshatra, pada) = NakshatraMapper.GetNakshatraPada(lon);
             Rasi navamsa          = NavamsaCalculator.GetNavamsaRasi(lon);
             int house             = HouseCalculator.GetHouseNumber(rasi, lagnaRasi);
+            int nakLordIdx        = DashaConstants.GetDashaLordIndex((int)nakshatra);
 
             list.Add(new PlanetPositionDto(
                 Graha:          graha,
@@ -141,10 +162,48 @@ public sealed class AstrologyEngine : IAstrologyEngine
                 SpeedPerDay:    (decimal)rawPlanets[i].Speed,
                 NavamsaRasi:    navamsa,
                 NakshatraTamil: VedicNames.NakshatraTamilNames[nakshatra],
-                PadaTamilLabel: VedicNames.PadaTamilLabels[pada]));
+                PadaTamilLabel: VedicNames.PadaTamilLabels[pada],
+                SignLord:       VedicNames.RasiLord[rasi].ToString(),
+                NakshatraLord:  DashaConstants.DashaSequence[nakLordIdx].ToString()
+            ));
         }
 
         return list;
+    }
+
+    /// <summary>
+    /// Appends the Lagna (Ascendant) as a 10th virtual planet row for the planets display table.
+    /// Lagna is excluded from Yoga/Dosha detection and chart layout so this is done last.
+    /// </summary>
+    private static IReadOnlyList<PlanetPositionDto> BuildAllPlanetDtos(
+        IReadOnlyList<PlanetPositionDto> ninePlanets,
+        double lagnaLon,
+        Rasi lagnaRasi,
+        Rasi navamsaLagnaRasi)
+    {
+        var all = new List<PlanetPositionDto>(ninePlanets);
+
+        var (lagnaNak, lagnaPada) = NakshatraMapper.GetNakshatraPada(lagnaLon);
+        int lagnaLordIdx          = DashaConstants.GetDashaLordIndex((int)lagnaNak);
+
+        all.Add(new PlanetPositionDto(
+            Graha:          Graha.Lagna,
+            Rasi:           lagnaRasi,
+            Longitude:      (decimal)lagnaLon,
+            DegreeInRasi:   (decimal)(lagnaLon % 30.0),
+            Nakshatra:      lagnaNak,
+            Pada:           lagnaPada,
+            House:          1,
+            IsRetrograde:   false,
+            SpeedPerDay:    0m,
+            NavamsaRasi:    navamsaLagnaRasi,
+            NakshatraTamil: VedicNames.NakshatraTamilNames[lagnaNak],
+            PadaTamilLabel: VedicNames.PadaTamilLabels[lagnaPada],
+            SignLord:       VedicNames.RasiLord[lagnaRasi].ToString(),
+            NakshatraLord:  DashaConstants.DashaSequence[lagnaLordIdx].ToString()
+        ));
+
+        return all;
     }
 
     /// <summary>

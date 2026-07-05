@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "1oRhrDLCOk4=",
+  "dgSpecHash": "iFjQMdB0xzg=",
   "success": true,
   "projectFilePath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.IntegrationTests\\Jathagam.IntegrationTests.csproj",
   "expectedPackageFiles": [
@@ -173,15 +173,5 @@
     "C:\\Users\\Home\\.nuget\\packages\\xunit.extensibility.execution\\2.9.2\\xunit.extensibility.execution.2.9.2.nupkg.sha512",
     "C:\\Users\\Home\\.nuget\\packages\\xunit.runner.visualstudio\\2.8.2\\xunit.runner.visualstudio.2.8.2.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1900",
-      "level": "Warning",
-      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
-      "projectPath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.IntegrationTests\\Jathagam.IntegrationTests.csproj",
-      "warningLevel": 1,
-      "filePath": "C:\\Enterprise Web Apps\\Jathagam\\Backend\\tests\\Jathagam.IntegrationTests\\Jathagam.IntegrationTests.csproj",
-      "targetGraphs": []
-    }
-  ]
+  "logs": []
 }

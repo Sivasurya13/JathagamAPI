@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Jathagam.IntegrationTests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5baa5cb596cd37a3c1575c55b09407a7211dc908")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b962b2463d02ab8d7aaa2108aebeacedd5e8fc1d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Jathagam.IntegrationTests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Jathagam.IntegrationTests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

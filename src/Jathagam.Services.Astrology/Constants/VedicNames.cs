@@ -210,4 +210,172 @@ internal static class VedicNames
     /// </summary>
     internal static readonly string[] PadaTamilLabels =
         ["", "முதல் பாதம்", "இரண்டாம் பாதம்", "மூன்றாம் பாதம்", "நான்காம் பாதம்"];
+
+    /// <summary>Tamil names for all 12 Rasis.</summary>
+    internal static readonly Dictionary<Rasi, string> RasiTamilNames = new()
+    {
+        [Rasi.Mesha]      = "மேஷம்",
+        [Rasi.Rishabha]   = "ரிஷபம்",
+        [Rasi.Mithuna]    = "மிதுனம்",
+        [Rasi.Kataka]     = "கடகம்",
+        [Rasi.Simha]      = "சிம்மம்",
+        [Rasi.Kanya]      = "கன்னி",
+        [Rasi.Tula]       = "துலாம்",
+        [Rasi.Vrishchika] = "விருச்சிகம்",
+        [Rasi.Dhanus]     = "தனுசு",
+        [Rasi.Makara]     = "மகரம்",
+        [Rasi.Kumbha]     = "கும்பம்",
+        [Rasi.Meena]      = "மீனம்",
+    };
+
+    /// <summary>Tamil names for all 9 Grahas plus Lagna.</summary>
+    internal static readonly Dictionary<Graha, string> GrahaTamilNames = new()
+    {
+        [Graha.Sun]     = "சூரியன்",
+        [Graha.Moon]    = "சந்திரன்",
+        [Graha.Mars]    = "செவ்வாய்",
+        [Graha.Mercury] = "புதன்",
+        [Graha.Jupiter] = "குரு",
+        [Graha.Venus]   = "சுக்கிரன்",
+        [Graha.Saturn]  = "சனி",
+        [Graha.Rahu]    = "ராகு",
+        [Graha.Ketu]    = "கேது",
+        [Graha.Lagna]   = "லக்னம்",
+    };
+
+    /// <summary>
+    /// Chaldean/Vedic planet numbers used in numerology.
+    /// Lagna does not have a number — its lord's number is used instead.
+    /// </summary>
+    internal static readonly Dictionary<Graha, int> PlanetNumbers = new()
+    {
+        [Graha.Sun]     = 1,
+        [Graha.Moon]    = 2,
+        [Graha.Jupiter] = 3,
+        [Graha.Rahu]    = 4,
+        [Graha.Mercury] = 5,
+        [Graha.Venus]   = 6,
+        [Graha.Ketu]    = 7,
+        [Graha.Saturn]  = 8,
+        [Graha.Mars]    = 9,
+    };
+
+    /// <summary>
+    /// Directional strength (Digbala) mapping: planet → primary compass direction.
+    /// Used for Vastu entrance-direction recommendation.
+    /// </summary>
+    internal static readonly Dictionary<Graha, string> PlanetDirection = new()
+    {
+        [Graha.Sun]     = "East",
+        [Graha.Moon]    = "North-West",
+        [Graha.Mars]    = "South",
+        [Graha.Mercury] = "North",
+        [Graha.Jupiter] = "North-East",
+        [Graha.Venus]   = "South-East",
+        [Graha.Saturn]  = "West",
+        [Graha.Rahu]    = "South-West",
+        [Graha.Ketu]    = "North-East",
+    };
+
+    internal static readonly Dictionary<string, string> DirectionTamil = new()
+    {
+        ["East"]       = "கிழக்கு",
+        ["West"]       = "மேற்கு",
+        ["North"]      = "வடக்கு",
+        ["South"]      = "தெற்கு",
+        ["North-East"] = "வடகிழக்கு",
+        ["North-West"] = "வடமேற்கு",
+        ["South-East"] = "தென்கிழக்கு",
+        ["South-West"] = "தென்மேற்கு",
+    };
+
+    /// <summary>Primary lucky colors associated with each planet.</summary>
+    internal static readonly Dictionary<Graha, string[]> PlanetColors = new()
+    {
+        [Graha.Sun]     = ["Saffron", "Orange", "Copper"],
+        [Graha.Moon]    = ["White", "Silver", "Cream"],
+        [Graha.Mars]    = ["Red", "Pink", "Coral"],
+        [Graha.Mercury] = ["Green", "Light Green", "Gray"],
+        [Graha.Jupiter] = ["Yellow", "Gold", "Cream"],
+        [Graha.Venus]   = ["White", "Green", "Light Blue"],
+        [Graha.Saturn]  = ["Black", "Blue", "Dark Purple"],
+        [Graha.Rahu]    = ["Smoke Gray", "Black", "Indigo"],
+        [Graha.Ketu]    = ["Mixed", "Ash", "Beige"],
+    };
+
+    internal static readonly Dictionary<Graha, string[]> PlanetColorsTamil = new()
+    {
+        [Graha.Sun]     = ["குங்குமம்", "ஆரஞ்சு", "செம்பு"],
+        [Graha.Moon]    = ["வெள்ளை", "வெள்ளி", "கிரீம்"],
+        [Graha.Mars]    = ["சிவப்பு", "இளஞ்சிவப்பு", "பவளம்"],
+        [Graha.Mercury] = ["பச்சை", "இளம் பச்சை", "சாம்பல்"],
+        [Graha.Jupiter] = ["மஞ்சள்", "தங்கம்", "கிரீம்"],
+        [Graha.Venus]   = ["வெள்ளை", "பச்சை", "இளம் நீலம்"],
+        [Graha.Saturn]  = ["கருப்பு", "நீலம்", "ஊதா"],
+        [Graha.Rahu]    = ["புகை சாம்பல்", "கருப்பு", "கடும் நீலம்"],
+        [Graha.Ketu]    = ["கலர்கலர்", "சாம்பல்", "வெண்மை"],
+    };
+
+    /// <summary>Kula Deivam (family deity) suggestion based on Lagna Rasi.</summary>
+    internal static readonly Dictionary<Rasi, string> RasiDeity = new()
+    {
+        [Rasi.Mesha]      = "Murugan",
+        [Rasi.Rishabha]   = "Lakshmi",
+        [Rasi.Mithuna]    = "Vishnu",
+        [Rasi.Kataka]     = "Parvathi",
+        [Rasi.Simha]      = "Murugan",
+        [Rasi.Kanya]      = "Saraswathi",
+        [Rasi.Tula]       = "Vishnu",
+        [Rasi.Vrishchika] = "Kali",
+        [Rasi.Dhanus]     = "Dakshinamurthy",
+        [Rasi.Makara]     = "Murugan",
+        [Rasi.Kumbha]     = "Vishnu",
+        [Rasi.Meena]      = "Lakshmi",
+    };
+
+    internal static readonly Dictionary<Rasi, string> RasiDeityTamil = new()
+    {
+        [Rasi.Mesha]      = "முருகன்",
+        [Rasi.Rishabha]   = "லக்ஷ்மி",
+        [Rasi.Mithuna]    = "விஷ்ணு",
+        [Rasi.Kataka]     = "பார்வதி",
+        [Rasi.Simha]      = "முருகன்",
+        [Rasi.Kanya]      = "சரஸ்வதி",
+        [Rasi.Tula]       = "விஷ்ணு",
+        [Rasi.Vrishchika] = "காளி",
+        [Rasi.Dhanus]     = "தக்ஷிணாமூர்த்தி",
+        [Rasi.Makara]     = "முருகன்",
+        [Rasi.Kumbha]     = "விஷ்ணு",
+        [Rasi.Meena]      = "லக்ஷ்மி",
+    };
+
+    /// <summary>
+    /// Lucky Tamil months associated with each planet's rulership.
+    /// Month names in English transliteration of Tamil months.
+    /// </summary>
+    internal static readonly Dictionary<Graha, string[]> PlanetLuckyMonths = new()
+    {
+        [Graha.Sun]     = ["Thai", "Maasi", "Panguni"],
+        [Graha.Moon]    = ["Aadi", "Avani", "Purattasi"],
+        [Graha.Mars]    = ["Vaikasi", "Aani", "Karthigai"],
+        [Graha.Mercury] = ["Purattasi", "Aippasi", "Chittirai"],
+        [Graha.Jupiter] = ["Margazhi", "Thai", "Panguni"],
+        [Graha.Venus]   = ["Panguni", "Chittirai", "Vaikasi"],
+        [Graha.Saturn]  = ["Avani", "Purattasi", "Karthigai"],
+        [Graha.Rahu]    = ["Aadi", "Purattasi", "Margazhi"],
+        [Graha.Ketu]    = ["Margazhi", "Thai", "Aadi"],
+    };
+
+    internal static readonly Dictionary<Graha, string[]> PlanetLuckyMonthsTamil = new()
+    {
+        [Graha.Sun]     = ["தை", "மாசி", "பங்குனி"],
+        [Graha.Moon]    = ["ஆடி", "ஆவணி", "புரட்டாசி"],
+        [Graha.Mars]    = ["வைகாசி", "ஆனி", "கார்த்திகை"],
+        [Graha.Mercury] = ["புரட்டாசி", "ஐப்பசி", "சித்திரை"],
+        [Graha.Jupiter] = ["மார்கழி", "தை", "பங்குனி"],
+        [Graha.Venus]   = ["பங்குனி", "சித்திரை", "வைகாசி"],
+        [Graha.Saturn]  = ["ஆவணி", "புரட்டாசி", "கார்த்திகை"],
+        [Graha.Rahu]    = ["ஆடி", "புரட்டாசி", "மார்கழி"],
+        [Graha.Ketu]    = ["மார்கழி", "தை", "ஆடி"],
+    };
 }

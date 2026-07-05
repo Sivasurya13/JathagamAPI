@@ -28,7 +28,11 @@ public record ChartCalculationResultDto(
     PanchangamDto Panchangam,
     IReadOnlyList<DashaDto> MahaDashas,
     IReadOnlyList<YogaDto> Yogas,
-    IReadOnlyList<DoshaDto> Doshas
+    IReadOnlyList<DoshaDto> Doshas,
+    NumerologyDto Numerology,
+    MarriageSuggestionsDto MarriageSuggestions,
+    VastuDetailsDto VastuDetails,
+    AshtakavargaDto Ashtakavarga
 );
 
 public record LagnaDto(
@@ -50,7 +54,9 @@ public record PlanetPositionDto(
     decimal SpeedPerDay,
     Rasi NavamsaRasi,
     string NakshatraTamil,
-    string PadaTamilLabel
+    string PadaTamilLabel,
+    string SignLord,
+    string NakshatraLord
 );
 
 public record HousePositionDto(
