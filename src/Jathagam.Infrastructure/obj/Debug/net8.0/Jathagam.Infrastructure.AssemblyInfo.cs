@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Jathagam.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b962b2463d02ab8d7aaa2108aebeacedd5e8fc1d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+042056ece0f4f4742eff6031a8df85d7479c2cf3")]
 [assembly: System.Reflection.AssemblyProductAttribute("Jathagam.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Jathagam.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
