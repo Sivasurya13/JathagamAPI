@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Jathagam.Services.Astrology")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+042056ece0f4f4742eff6031a8df85d7479c2cf3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+21ec69347d7a1c3cf49f847e87ddb452c7ab6fe7")]
 [assembly: System.Reflection.AssemblyProductAttribute("Jathagam.Services.Astrology")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Jathagam.Services.Astrology")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

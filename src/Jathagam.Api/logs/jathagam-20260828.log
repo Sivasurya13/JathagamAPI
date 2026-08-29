@@ -1,0 +1,132 @@
+2026-08-28 17:59:40.063 +05:30 [INF] Executed DbCommand (145ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2026-08-28 17:59:40.200 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT migration_id, product_version
+FROM "__EFMigrationsHistory"
+ORDER BY migration_id;
+2026-08-28 17:59:40.417 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2026-08-28 17:59:40.535 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1 FROM pg_catalog.pg_class c
+    JOIN pg_catalog.pg_namespace n ON n.oid=c.relnamespace
+    WHERE n.nspname='public' AND
+          c.relname='__EFMigrationsHistory'
+)
+2026-08-28 17:59:40.541 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT migration_id, product_version
+FROM "__EFMigrationsHistory"
+ORDER BY migration_id;
+2026-08-28 17:59:40.587 +05:30 [INF] No migrations were applied. The database is already up to date.
+2026-08-28 17:59:40.591 +05:30 [INF] Database migrated successfully.
+2026-08-28 17:59:40.604 +05:30 [INF] Jathagam API starting on Development
+2026-08-28 17:59:40.647 +05:30 [INF] User profile is available. Using 'C:\Users\Home\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-08-28 17:59:40.999 +05:30 [INF] Now listening on: http://localhost:5000
+2026-08-28 17:59:41.003 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-08-28 17:59:41.006 +05:30 [INF] Hosting environment: Development
+2026-08-28 17:59:41.010 +05:30 [INF] Content root path: C:\Enterprise Web Apps\Jathagam\Backend\src\Jathagam.Api
+2026-08-28 18:05:07.164 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/v1/places/search?q=co&lang=ta - null null
+2026-08-28 18:05:07.396 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-08-28 18:05:07.401 +05:30 [INF] CORS policy execution successful.
+2026-08-28 18:05:07.413 +05:30 [INF] HTTP OPTIONS /api/v1/places/search responded 204 in 168.4542ms
+2026-08-28 18:05:07.432 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/v1/places/search?q=co&lang=ta - 204 null null 377.9678ms
+2026-08-28 18:05:07.449 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/v1/places/search?q=co&lang=ta - application/json null
+2026-08-28 18:05:07.472 +05:30 [INF] CORS policy execution successful.
+2026-08-28 18:05:07.489 +05:30 [INF] No cached response available for this request.
+2026-08-28 18:05:07.697 +05:30 [INF] Executing endpoint 'Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api)'
+2026-08-28 18:05:07.876 +05:30 [INF] Route matched with {action = "Search", controller = "Places"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(System.String, System.String, System.Threading.CancellationToken) on controller Jathagam.Api.Controllers.PlacesController (Jathagam.Api).
+2026-08-28 18:05:10.214 +05:30 [INF] Executing OkObjectResult, writing value of type 'Jathagam.Application.Common.ApiResponse`1[[System.Collections.Generic.IReadOnlyList`1[[Jathagam.Application.DTOs.Places.PlaceSearchResultDto, Jathagam.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-28 18:05:10.305 +05:30 [INF] Executed action Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api) in 2365.2499ms
+2026-08-28 18:05:10.352 +05:30 [INF] Executed endpoint 'Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api)'
+2026-08-28 18:05:10.362 +05:30 [INF] The response could not be cached for this request.
+2026-08-28 18:05:10.402 +05:30 [INF] HTTP GET /api/v1/places/search responded 200 in 2937.4642ms
+2026-08-28 18:05:10.453 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/v1/places/search?q=co&lang=ta - 200 null application/json; charset=utf-8 3004.1714ms
+2026-08-28 18:05:13.476 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/v1/places/search?q=coc&lang=ta - null null
+2026-08-28 18:05:13.494 +05:30 [INF] CORS policy execution successful.
+2026-08-28 18:05:13.497 +05:30 [INF] HTTP OPTIONS /api/v1/places/search responded 204 in 9.5134ms
+2026-08-28 18:05:13.501 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/v1/places/search?q=coc&lang=ta - 204 null null 24.2771ms
+2026-08-28 18:05:13.519 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/v1/places/search?q=coc&lang=ta - application/json null
+2026-08-28 18:05:13.532 +05:30 [INF] CORS policy execution successful.
+2026-08-28 18:05:13.535 +05:30 [INF] No cached response available for this request.
+2026-08-28 18:05:13.540 +05:30 [INF] Executing endpoint 'Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api)'
+2026-08-28 18:05:13.548 +05:30 [INF] Route matched with {action = "Search", controller = "Places"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(System.String, System.String, System.Threading.CancellationToken) on controller Jathagam.Api.Controllers.PlacesController (Jathagam.Api).
+2026-08-28 18:05:14.650 +05:30 [INF] Executing OkObjectResult, writing value of type 'Jathagam.Application.Common.ApiResponse`1[[System.Collections.Generic.IReadOnlyList`1[[Jathagam.Application.DTOs.Places.PlaceSearchResultDto, Jathagam.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-28 18:05:14.656 +05:30 [INF] Executed action Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api) in 1102.0242ms
+2026-08-28 18:05:14.663 +05:30 [INF] Executed endpoint 'Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api)'
+2026-08-28 18:05:14.665 +05:30 [INF] The response could not be cached for this request.
+2026-08-28 18:05:14.668 +05:30 [INF] HTTP GET /api/v1/places/search responded 200 in 1136.7624ms
+2026-08-28 18:05:14.671 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/v1/places/search?q=coc&lang=ta - 200 null application/json; charset=utf-8 1152.4171ms
+2026-08-28 18:05:25.050 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/v1/places/search?q=coch&lang=ta - null null
+2026-08-28 18:05:25.060 +05:30 [INF] CORS policy execution successful.
+2026-08-28 18:05:25.063 +05:30 [INF] HTTP OPTIONS /api/v1/places/search responded 204 in 2.5574ms
+2026-08-28 18:05:25.066 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/v1/places/search?q=coch&lang=ta - 204 null null 15.9899ms
+2026-08-28 18:05:25.080 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/v1/places/search?q=coch&lang=ta - application/json null
+2026-08-28 18:05:25.085 +05:30 [INF] CORS policy execution successful.
+2026-08-28 18:05:25.088 +05:30 [INF] No cached response available for this request.
+2026-08-28 18:05:25.099 +05:30 [INF] Executing endpoint 'Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api)'
+2026-08-28 18:05:25.101 +05:30 [INF] Route matched with {action = "Search", controller = "Places"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(System.String, System.String, System.Threading.CancellationToken) on controller Jathagam.Api.Controllers.PlacesController (Jathagam.Api).
+2026-08-28 18:05:25.582 +05:30 [INF] Executing OkObjectResult, writing value of type 'Jathagam.Application.Common.ApiResponse`1[[System.Collections.Generic.IReadOnlyList`1[[Jathagam.Application.DTOs.Places.PlaceSearchResultDto, Jathagam.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-28 18:05:25.611 +05:30 [INF] Executed action Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api) in 499.8698ms
+2026-08-28 18:05:25.636 +05:30 [INF] Executed endpoint 'Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api)'
+2026-08-28 18:05:25.648 +05:30 [INF] The response could not be cached for this request.
+2026-08-28 18:05:25.652 +05:30 [INF] HTTP GET /api/v1/places/search responded 200 in 566.5959ms
+2026-08-28 18:05:25.661 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/v1/places/search?q=coch&lang=ta - 200 null application/json; charset=utf-8 581.0232ms
+2026-08-28 18:05:27.100 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/v1/places/search?q=cochi&lang=ta - null null
+2026-08-28 18:05:27.131 +05:30 [INF] CORS policy execution successful.
+2026-08-28 18:05:27.135 +05:30 [INF] HTTP OPTIONS /api/v1/places/search responded 204 in 4.2155ms
+2026-08-28 18:05:27.161 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/v1/places/search?q=cochi&lang=ta - 204 null null 60.6266ms
+2026-08-28 18:05:27.218 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/v1/places/search?q=cochi&lang=ta - application/json null
+2026-08-28 18:05:27.227 +05:30 [INF] CORS policy execution successful.
+2026-08-28 18:05:27.230 +05:30 [INF] No cached response available for this request.
+2026-08-28 18:05:27.232 +05:30 [INF] Executing endpoint 'Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api)'
+2026-08-28 18:05:27.235 +05:30 [INF] Route matched with {action = "Search", controller = "Places"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(System.String, System.String, System.Threading.CancellationToken) on controller Jathagam.Api.Controllers.PlacesController (Jathagam.Api).
+2026-08-28 18:05:27.636 +05:30 [INF] Executing OkObjectResult, writing value of type 'Jathagam.Application.Common.ApiResponse`1[[System.Collections.Generic.IReadOnlyList`1[[Jathagam.Application.DTOs.Places.PlaceSearchResultDto, Jathagam.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-28 18:05:27.686 +05:30 [INF] Executed action Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api) in 440.0252ms
+2026-08-28 18:05:27.700 +05:30 [INF] Executed endpoint 'Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api)'
+2026-08-28 18:05:27.702 +05:30 [INF] The response could not be cached for this request.
+2026-08-28 18:05:27.707 +05:30 [INF] HTTP GET /api/v1/places/search responded 200 in 480.4811ms
+2026-08-28 18:05:27.834 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/v1/places/search?q=cochi&lang=ta - 200 null application/json; charset=utf-8 615.7664ms
+2026-08-28 18:05:28.033 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/v1/places/search?q=cochin&lang=ta - null null
+2026-08-28 18:05:28.044 +05:30 [INF] CORS policy execution successful.
+2026-08-28 18:05:28.060 +05:30 [INF] HTTP OPTIONS /api/v1/places/search responded 204 in 16.6521ms
+2026-08-28 18:05:28.071 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/v1/places/search?q=cochin&lang=ta - 204 null null 37.0279ms
+2026-08-28 18:05:28.093 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5000/api/v1/places/search?q=cochin&lang=ta - application/json null
+2026-08-28 18:05:28.112 +05:30 [INF] CORS policy execution successful.
+2026-08-28 18:05:28.117 +05:30 [INF] No cached response available for this request.
+2026-08-28 18:05:28.119 +05:30 [INF] Executing endpoint 'Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api)'
+2026-08-28 18:05:28.122 +05:30 [INF] Route matched with {action = "Search", controller = "Places"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(System.String, System.String, System.Threading.CancellationToken) on controller Jathagam.Api.Controllers.PlacesController (Jathagam.Api).
+2026-08-28 18:05:28.700 +05:30 [INF] Executing OkObjectResult, writing value of type 'Jathagam.Application.Common.ApiResponse`1[[System.Collections.Generic.IReadOnlyList`1[[Jathagam.Application.DTOs.Places.PlaceSearchResultDto, Jathagam.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-08-28 18:05:28.759 +05:30 [INF] Executed action Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api) in 623.1767ms
+2026-08-28 18:05:28.783 +05:30 [INF] Executed endpoint 'Jathagam.Api.Controllers.PlacesController.Search (Jathagam.Api)'
+2026-08-28 18:05:28.801 +05:30 [INF] The response could not be cached for this request.
+2026-08-28 18:05:28.825 +05:30 [INF] HTTP GET /api/v1/places/search responded 200 in 713.2688ms
+2026-08-28 18:05:28.851 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5000/api/v1/places/search?q=cochin&lang=ta - 200 null application/json; charset=utf-8 758.7971ms
+2026-08-28 18:05:48.835 +05:30 [INF] Request starting HTTP/1.1 OPTIONS http://localhost:5000/api/v1/jathagam/calculate - null null
+2026-08-28 18:05:48.847 +05:30 [INF] CORS policy execution successful.
+2026-08-28 18:05:48.850 +05:30 [INF] HTTP OPTIONS /api/v1/jathagam/calculate responded 204 in 2.8259ms
+2026-08-28 18:05:48.854 +05:30 [INF] Request finished HTTP/1.1 OPTIONS http://localhost:5000/api/v1/jathagam/calculate - 204 null null 18.9829ms
+2026-08-28 18:05:48.867 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5000/api/v1/jathagam/calculate - application/json 385
+2026-08-28 18:05:48.876 +05:30 [INF] CORS policy execution successful.
+2026-08-28 18:05:48.878 +05:30 [INF] Executing endpoint 'Jathagam.Api.Controllers.JathagamController.Calculate (Jathagam.Api)'
+2026-08-28 18:05:48.888 +05:30 [INF] Route matched with {action = "Calculate", controller = "Jathagam"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Calculate(Jathagam.Application.DTOs.Jathagam.BirthInputDto, System.Threading.CancellationToken) on controller Jathagam.Api.Controllers.JathagamController (Jathagam.Api).
+2026-08-28 18:05:50.583 +05:30 [INF] Executed DbCommand (129ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?', @p3='?' (DbType = Int32), @p4='?', @p5='?', @p6='?' (DbType = DateTime), @p7='?' (DbType = Date), @p8='?' (DbType = Int32), @p9='?' (DbType = Int32), @p10='?' (DbType = Decimal), @p11='?' (DbType = Decimal), @p12='?', @p13='?', @p14='?' (DbType = Time), @p15='?', @p16='?' (DbType = DateTime), @p17='?' (DbType = Guid), @p18='?' (DbType = Int32), @p19='?' (DbType = Decimal), @p20='?' (DbType = Guid), @p21='?' (DbType = DateTime), @p22='?' (DbType = DateTime), @p23='?' (DbType = Decimal), @p24='?' (DbType = Decimal), @p25='?' (DbType = Int32), @p26='?' (DbType = Int32), @p27='?' (DbType = Int32), @p28='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO birth_details (id, ayanamsa, birthplace_name, chart_style, city, country_code, created_at, date_of_birth, gender, language_preference, latitude, longitude, name, state, time_of_birth, timezone_id, updated_at)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16)
+RETURNING is_unknown_time;
+INSERT INTO chart_results (id, ayanamsa, ayanamsa_value, birth_detail_id, calculated_at, created_at, julian_day, lagna_longitude, lagna_rasi, moon_rasi, sun_rasi, updated_at)
+VALUES (@p17, @p18, @p19, @p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28);
+2026-08-28 18:05:50.662 +05:30 [INF] Executing OkObjectResult, writing value of type 'Jathagam.Application.Common.ApiResponse`1[[Jathagam.Application.DTOs.Jathagam.JathagamReportDto, Jathagam.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-08-28 18:05:50.780 +05:30 [INF] Executed action Jathagam.Api.Controllers.JathagamController.Calculate (Jathagam.Api) in 1882.1388ms
+2026-08-28 18:05:50.783 +05:30 [INF] Executed endpoint 'Jathagam.Api.Controllers.JathagamController.Calculate (Jathagam.Api)'
+2026-08-28 18:05:50.787 +05:30 [INF] HTTP POST /api/v1/jathagam/calculate responded 200 in 1910.6793ms
+2026-08-28 18:05:50.801 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5000/api/v1/jathagam/calculate - 200 null application/json; charset=utf-8 1934.0867ms
